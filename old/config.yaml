@@ -1,0 +1,24 @@
+# config.yaml
+processing:
+  max_samples: 100000
+  min_sentence_length: 3
+  max_sentence_length: 50
+  batch_size: 1000
+  num_workers: 4  # Set to number of CPU cores
+
+filtering:
+  min_similarity: 0.5
+  max_similarity: 0.98
+  remove_urls: true
+  remove_special_chars: true
+
+balancing:
+  min_samples_per_type: 500
+  max_samples_per_type: 10000
+  enable_augmentation: false  # Set to true for rare error types
+  augmentation_factor: 2
+
+output:
+  formats: ["jsonl", "csv", "json"]
+  include_detailed_errors: false
+  save_samples: true
